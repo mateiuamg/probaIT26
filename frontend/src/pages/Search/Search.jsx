@@ -2,10 +2,6 @@ import React, { useState } from 'react';
 import like from './../../assets/turtle-like.png';
 import turtleImage from '../../assets/turttle.png';
 import shadowImage from '../../assets/mirror.png';
-import Poza1 from './../../assets/habibi.jpg';
-import Poza2 from './../../assets/orezculapte.jpg';
-import Poza3 from './../../assets/imidaiunleu.jpg';
-import Poza4 from './../../assets/brain.jpg';
 import selfieStickImage from '../../assets/selfiestick.png';
 import './Search.css';
 
@@ -17,7 +13,7 @@ const vlogsData = [
     timeAgo: '12h ago',
     likes: 115,
     tags: ['IT', 'SEDINTA'],
-    thumbnail: Poza1,
+    thumbnail: null,
     description: 'Stai putin ca ma gandesc... ba ejti neboon ce a iesit aici, habibi come to deploy pe vineri la 17:59.',
     commentsCount: 10
   },
@@ -28,7 +24,7 @@ const vlogsData = [
     timeAgo: '1d ago',
     likes: 64,
     tags: ['IT'],
-    thumbnail: Poza2,
+    thumbnail: null,
     description: 'Cand mananci orez cu lapte si iti pica serverul de productie chiar in mijlocul demo-ului. N-am facut nimic sefu!',
     commentsCount: 6
   },
@@ -86,7 +82,7 @@ const mostLikedData = [
     timeAgo: '12h ago',
     likes: 540,
     tags: ['IT', 'SPORT', 'prea multe buguri', 'hai ba'],
-    thumbnail: Poza3,
+    thumbnail: null,
     description: 'Imi dai un leu sa-mi iau un fix la bug-ul asta? Ca deja ma uit la monitor ca pisica la 100 de lei de la buni.',
     commentsCount: 24
   },
@@ -97,7 +93,7 @@ const mostLikedData = [
     timeAgo: '1d ago',
     likes: 412,
     tags: ['IT', 'SPORT'],
-    thumbnail: Poza4,
+    thumbnail: null,
     description: 'Creierul meu la 3 dimineata incercand sa inteleaga ce a scris colegul acum 6 luni fara niciun comentariu.',
     commentsCount: 19
   },
@@ -108,7 +104,7 @@ const mostLikedData = [
     timeAgo: '2d ago',
     likes: 320,
     tags: ['IT', 'MEME'],
-    thumbnail: Poza1,
+    thumbnail: null,
     description: 'Sefule, am rezolvat bug-ul! Bine, acum au aparut alte trei, dar ala principal nu mai e, sa moara Bibis!',
     commentsCount: 11
   },
@@ -119,7 +115,7 @@ const mostLikedData = [
     timeAgo: '3d ago',
     likes: 295,
     tags: ['IT', 'RO'],
-    thumbnail: Poza2,
+    thumbnail: null,
     description: 'Cand compileaza codul din prima fara erori si nu stii daca esti geniu sau ai uitat sa salvezi fisierul.',
     commentsCount: 9
   }
@@ -374,5 +370,5 @@ export default function Search() {
         </div>
       )}
     </div>
-  );
+  )
 }
