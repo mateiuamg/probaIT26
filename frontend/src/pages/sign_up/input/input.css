@@ -1,0 +1,31 @@
+.input-wrapper{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 2px solid white;
+}
+
+input{
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: normal;
+    color: white;
+    padding-top: 15px;
+    padding-left: 25px;
+
+    height: 40%;
+    width: 80%;
+    border-width:0px;
+    border: none;
+    background: none;
+}
+
+input::placeholder {
+    color: white;
+    opacity: 1;
+}
+
+img{
+    height: 70%;
+}

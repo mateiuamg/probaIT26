@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.signup-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 500px;
+    min-height: 620px;
+    height: auto;
+    padding-bottom: 32px;
+    background-color: blue;
+    border-radius: 50px;
+    z-index: 2;
+}
+
+.title-wrapper {
+    color: white;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 25px;
+    line-height: 1.2;
+    margin-top: 38px;
+    padding: 0 20px;
+}
+
+.title-wrapper p {
+    margin: 0;
+}
+
+.inputs-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    width: 86%;
+    margin: 24px auto 0;
+}
+
+.inputs-wrapper > * {
+    width: 100%;
+    min-height: 48px;
+    color: white;
+}
+
+.inputs-wrapper input,
+.inputs-wrapper label,
+.inputs-wrapper span,
+.inputs-wrapper p {
+    color: white !important;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+}
+
+.inputs-wrapper input {
+    width: 100%;
+    min-height: 42px;
+    font-size: 15px;
+    background: transparent;
+}
+
+.inputs-wrapper input::placeholder {
+    color: rgba(255, 255, 255, 0.85) !important;
+    opacity: 1;
+}
+
+.button-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 24px;
+}
+
+.button-wrapper button {
+    width: 52%;
+    height: 52px;
+    border: none;
+    border-radius: 10px;
+    background-color: #322E33;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 1;
+    text-align: center;
+    cursor: pointer;
+}
+
+.button-wrapper button:hover:not(:disabled) {
+    opacity: 0.92;
+}
+
+.button-wrapper button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.status-message {
+    margin: 12px 20px 0;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Ai deja cont? Conectează-te */
+.signin-redirect-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 16px;
+    padding: 0 20px;
+}
+
+.signin-redirect-text {
+    margin: 0;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.signin-redirect-link {
+    color: #5ea8ff;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.signin-redirect-link:hover {
+    opacity: 0.85;
+}
+
+@media (max-width: 1180px) {
+    .signup-container {
+        width: 550px;
+        min-height: 660px;
+    }
+
+    .title-wrapper {
+        font-size: 28px;
+        margin-top: 44px;
+    }
+
+    .inputs-wrapper {
+        width: 86%;
+        gap: 16px;
+        margin: 28px auto 0;
+    }
+
+    .button-wrapper {
+        margin-top: 28px;
+    }
+
+    .button-wrapper button {
+        width: 55%;
+        height: 55px;
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .signup-container {
+        width: 90vw;
+        min-height: 540px;
+        border-radius: 32px;
+        padding-bottom: 28px;
+    }
+
+    .title-wrapper {
+        font-size: 20px;
+        margin-top: 30px;
+    }
+
+    .inputs-wrapper {
+        width: 90%;
+        gap: 14px;
+        margin: 20px auto 0;
+    }
+
+    .button-wrapper {
+        margin-top: 22px;
+    }
+
+    .button-wrapper button {
+        width: 70%;
+        height: 48px;
+        font-size: 19px;
+    }
+
+    .signin-redirect-text {
+        font-size: 12px;
+    }
+}

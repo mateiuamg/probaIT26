@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+.forgot-container{
+    height: 400px;
+    width: 580px;
+    background-color: blue;
+    border-radius: 50px;
+    z-index: 2;
+}
+
+.title-wrapper{
+    color: white;
+    text-align: center;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 35px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    margin-top: 50px;
+}
+
+.title-wrapper {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    
+}
+
+
+.inputs-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;   
+
+    width: 80%;
+    height: 30%;
+
+    margin: 50px;
+    align-self: center;
+}
+
+.button-wrapper{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 20%;
+    margin-top: -55px;
+}
+
+button{
+    width: 50%;
+    height: 50%;
+    border: none;
+    border-radius: 10px;
+    background-color:#322E33;;
+    color: white;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    margin-top: 50px;
+    cursor: pointer;
+    bottom: 100px;
+}
+@media (max-width: 1180px) {
+    .forgot-container {
+        width: 580px;
+        height: 440px;
+    }
+
+    .title-wrapper {
+        font-size: 32px;
+        margin-top: 45px;
+    }
+
+    .inputs-wrapper {
+        width: 80%;
+        height: auto;
+        gap: 14px;
+        margin: 30px auto;
+    }
+
+    .button-wrapper {
+        height: auto;
+        margin-top: 10px;
+    }
+
+    button {
+        width: 55%;
+        height: 52px;
+        font-size: 22px;
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .forgot-container {
+        width: 90vw;
+        height: auto;
+        min-height: 360px;
+        border-radius: 32px;
+        padding-bottom: 28px;
+    }
+
+    .title-wrapper {
+        font-size: 24px;
+        margin-top: 32px;
+    }
+
+    .inputs-wrapper {
+        width: 88%;
+        height: auto;
+        gap: 14px;
+        margin: 22px auto;
+    }
+
+    .button-wrapper {
+        height: auto;
+        margin-top: 10px;
+    }
+
+    button {
+        width: 70%;
+        height: 48px;
+        font-size: 19px;
+        margin-top: 15px;
+    }
+}
+
